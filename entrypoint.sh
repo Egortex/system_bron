@@ -10,4 +10,4 @@ echo $DATABASE_URL
 npx prisma migrate status
 
 echo "Starting app..."
-node dist/src/index.js
+node dist/index.js
